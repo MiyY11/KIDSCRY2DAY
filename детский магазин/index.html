@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интернет-магазин-Детская-одежда</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__promo">
+            <a href="/" class="header__promo-link">Get 25% off buying the entire capsule collection</a>
+            <a href="/" class="header__promo-link">Subscribe to us and get 15% off your first order</a>
+        </div>
+        <div class="header__body">
+            <div class="header__body-inner container">
+                <a href="/" class="header-logo">
+                    <img
+                     src="./image/Logo.png" 
+                     alt="Логотип детского магазина" 
+                     class="header-logo-image"
+                     width="35" height="60"
+                    />
+                </a>
+                <nav class="header-menu">
+                    <ul class="header-menu-list">
+                        <li class="header-menu-item">
+                            <a href="/" class="header-menu-link">Shop +</a>
+                        </li>
+                        <li class="header-menu-item">
+                            <a href="/" class="header-menu-link">Our team</a>
+                        </li>
+                        <li class="header-menu-item">
+                            <a href="/" class="header-menu-link">Our impact</a>
+                        </li>
+                        <li class="header-menu-item">
+                            <a href="/" class="header-menu-link">Gift card</a>
+                        </li>
+                        <li class="header-menu-item">
+                            <a href="/" class="header-menu-link">FAQ</a>
+                        </li>
+                        <li class="header-menu-item">
+                            <a href="/" class="header-menu-link">Journal</a>
+                        </li>
+                        <li class="header-menu-item">
+                            <a href="/" class="header-menu-link">Contacts</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header__controls">
+                    <div class="search-widget">
+                        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.8611 14.2008L10.7151 10.0524C11.6314 8.98822 12.1869 7.60541 12.1869 6.09369C12.1869 2.73274 9.4541 0 6.09345 0C2.73264 0.000110133 0 2.73302 0 6.09369C0 9.45463 2.73281 12.1874 6.09345 12.1874C7.60517 12.1874 8.98793 11.6318 10.052 10.7155L14.198 14.8617C14.2917 14.9531 14.4111 15 14.5306 15C14.6502 15 14.7696 14.9531 14.8611 14.8617C15.0463 14.6788 15.0463 14.3837 14.8611 14.2008L14.8611 14.2008ZM6.09308 11.2501C3.25021 11.2501 0.936827 8.93676 0.936827 6.09369C0.936827 3.25042 3.25012 0.93723 6.09308 0.93723C8.93596 0.93723 11.2493 3.25062 11.2493 6.09369C11.2495 8.93639 8.93616 11.2501 6.09308 11.2501Z" fill="white"/>
+                        </svg>
+                        <span class="search-text">Search</span>
+                    </div>
+                    <a href="/cart" class="cart-widget">(CART 02)</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="hero__body">
+                <p class="hero__subtitle">TREEHOUSE:</p>
+                <h1 class="hero__title">Little Clothes.</br> <span class="hero__title-span">Big Impact.</span></h1>
+                <p>High-quality children's clothing, crafted with 
+                    care from sustainable materials that are kind 
+                    to the planet. These timeless styles are the 
+                    perfect companions for your little adventurer,
+                    wherever their imagination takes them.
+                </p>
+            
+                <div class="hero__actions"> 
+                    <a href="/" class="hero__button-text">
+                        SHOP NOW
+                    </a>
+                    <a href="/" class="hero__button-arrow">
+                        <svg width="14" height="11" viewBox="0 0 14 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M9.8091 7.31276C8.90534 8.48215 8.40035 9.8373 8.20745 10.7469L9.3444 11C9.50608 10.2376 9.94517 9.05694 10.7212 8.05277C11.4906 7.0573 12.5597 6.27096 14 6.1736V4.98283C12.9893 4.98283 10.341 4.08993 9.3402 0L8.21165 0.28989C8.78002 2.61258 9.8412 4.08947 10.9536 4.98283H0V6.17489H10.915C10.492 6.51515 10.1244 6.90477 9.8091 7.31276Z" fill="white"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero__extra">
+                <div class="hero__extra-inner container">
+                    <p class="hero__extra-quote">* Buy good, do good</p>
+                    
+                    <div class="hero__extra-scroll">
+                        <span>Scroll</span>
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M5.35204 9.4078C4.28895 8.63314 3.057 8.2003 2.2301 8.03496L2 9.00948C2.69307 9.14807 3.76642 9.52443 4.6793 10.1896C5.58427 10.8491 6.29912 11.7655 6.38764 13L7.47015 13C7.47015 12.1337 8.28188 9.86372 12 9.00589L11.7365 8.03856C9.62493 8.52573 8.2823 9.43532 7.47015 10.3888L7.47015 1L6.38647 1L6.38647 10.3557C6.07714 9.99315 5.72294 9.67807 5.35204 9.4078Z" fill="white"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about-treehouse-section">
+            <div class="about-treehouse-section__wrapper container">
+                <div class="about-treehouse-section__content">
+                    <p class="about-treehouse-section__pre-headline">WELCOME</p>
+                    <h2 class="about-treehouse-section__headline">Hi, meet<br>TreeHouse.</h2>
+                    <p class="about-treehouse-section__description">
+                        Mindfully crafted gender-neutral<br> 
+                        children's clothing focused on your little<br>
+                        one and designed with great care for our <br>
+                        planet and the people on it.
+                    </p>
+
+                    <div class="treehouse__actions">
+                        <a href="/" class="treehouse__button--text">
+                           READ MORE
+                        </a>
+
+                        <a href="/" class="treehouse__button--circle-arrow"> 
+                            <svg width="14" height="11" viewBox="0 0 14 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M9.8091 7.31276C8.90534 8.48215 8.40035 9.8373 8.20745 10.7469L9.3444 11C9.50608 10.2376 9.94517 9.05694 10.7212 8.05277C11.4906 7.0573 12.5597 6.27096 14 6.1736V4.98283C12.9893 4.98283 10.341 4.08993 9.3402 0L8.21165 0.28989C8.78002 2.61258 9.8412 4.08947 10.9536 4.98283H0V6.17489H10.915C10.492 6.51515 10.1244 6.90477 9.8091 7.31276Z" fill="white"/>
+                            </svg>
+                        </a>
+                    </div>
+                    
+                </div>
+                    <div class="about-treehouse-section__images">
+                       <img src="./image/Папоротник.png" alt="Рука держит папоротник" class="about-treehouse-section__image about-treehouse-section__image--main">
+                       <img src="./image/ребенок.png" alt="Веселый ребенок" class="about-treehouse-section__image about-treehouse-section__image--secondary">
+                       <img src="./image/leaf 1.svg" alt="Лист папоротника" class="about-treehouse-section__decorative-leaf about-treehouse-section__decorative-leaf--1">
+                       <img src="./image/TreeHouse.svg" alt="Текст: TreeHouse" class="about-treehouse-section__decorative-text about-treehouse-section__decorative-text--1">
+                    </div>  
+                    
+            </div>
+        </section>
+        <section class="our-care-section">
+            <div class="our-care-section__wrapper container">
+                <div class="our-care-section__left-page">
+                    <p class="our-care-section__pre-headline">Our care</p>
+                    <h2 class="our-care-section__title">We prioritize your<br>
+                    peace of mind.</h2>
+
+                    <!-- Пункт 1 -->
+                    <div class="our-care-section__info-item">
+                        <span class="our-care-section__item-number">1</span>
+                        <div class="our-care-section__item-text-content">
+                            <h3>SAVING YOUR TIME</h3>
+                            <p class="our-care-section-right">Each item in our collection seamlessly matches the<br>
+                             next. Invest in a few pieces or the entire line for a<br>
+                            season's worth of clothing options, designed to last<br>
+                            and be loved by others once your little one has grown.</p>
+                        </div>
+                    </div>
+
+                    <!-- Пункт 2 -->
+                    <div class="our-care-section__info-item">
+                        <span class="our-care-section__item-number">2</span>
+                        <div class="our-care-section__item-text-content">
+                            <h3>ETHICAL MANUFACTURING</h3>
+                            <p class="our-care-section-right">Our commitment to ethical production isn’t just<br>
+                            rhetoric. We place the welfare of workers and the<br>
+                            environment at the forefront of our decision making.<br>
+                            Always.</p>
+                        </div>
+                    </div>
+                     <!-- Нижнее левое изображение -->
+                    <div class="our-care-section__image-wrapper our-care-section__image-wrapper--bottom-left">
+                        <img src="./image/3frame/hands.png" alt="Росток в руках" class="our-care-section__main-image">
+                    </div>
+                </div>
+                 <!-- Правая страница -->
+                <div class="our-care-section__right-page">
+                    <!-- Верхнее правое изображение -->
+                    <div class="our-care-section__image-wrapper our-care-section__image-wrapper--top-right">
+                        <img src="./image/3frame/child.png" alt="Дети" class="our-care-section__main-image">
+                        <!-- Если есть оверлей, то тут -->
+                        <!-- <img src="URL_ВОЛШЕБНОЙ_ПАЛОЧКИ" alt="Magic wand" class="our-care-section__overlay-drawing our-care-section__overlay-drawing--wand"> -->
+                    </div>
+
+                    <!-- Пункт 3 -->
+                    <div class="our-care-section_right">
+                        <div class="our-care-section__info-item">
+                            <span class="our-care-section__item-number">3</span>
+                            <div class="our-care-section__item-text-content">
+                                <h3>THE HIGHEST QUALITY</h3>
+                                <p class="our-care-section-left">We use only the highest quality sustainable fabrics,<br>
+                                including GOTS-certified organic cotton and OEKO-<br>
+                                TEX® STANDARD 100 linen, to ensure your child’s<br>
+                                delicate skin is cared for.</p>
+                            </div>
+                        </div>
+
+                        <!-- Пункт 4 -->
+                        <div class="our-care-section__info-item">
+                            <span class="our-care-section__item-number">4</span>
+                            <div class="our-care-section__item-text-content">
+                                <h3>WOMAN OWNED BRAND</h3>
+                                <p class="our-care-section-left">When you choose us, you’re supporting an ethical<br>
+                                and sustainable small business owned by a woman.<br>
+                                We don’t just talk the talk, we walk the walk.</p>
+                            </div>
+                        </div>
+                      
+                </div>
+            </div>
+        </section>
+        <section class="offers">
+            <div class="offers__body">
+                <p class="offers__subtitle">LET’S MAKE SHOPPING</p>
+                <h2 class="offers__title">What are you looking for?</h2>
+                <div class="offers__content">
+                    <div class="offers__image">
+                        <img src="./image/4frame/top.png" alt="Футболка">
+                    </div>
+                    <ul class="offers__list">
+                        <li class="offers__litems">
+                            <a href="/" class="offers__link">tops</a>
+                        </li>
+                        <li class="offers__litems">
+                            <a href="/" class="offers__link">bottoms</a>
+                        </li>
+                        <li class="offers__litems">
+                            <a href="/" class="offers__link">roompers</a>
+                        </li>
+                        <li class="offers__litems">
+                            <a href="/" class="offers__link">hats</a>
+                        </li>
+                        <li class="offers__litems">
+                            <a href="/" class="offers__link">all collection</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="sale">
+            <div class="sale__body">
+
+                <div class="sale__column sale__column--left">
+                    <img class="sale__image--fon" src="./image/5frame/blue_fon.png" alt="Голубой фон">
+                    <div class="sale__content">
+                        <h2 class="sale__content-title">25% off</h2>
+                        <p class="sale__content-text">Save yourself the headache of endless<br>
+                        shopping with our Capsule Collection. Buy all 14<br>
+                        pieces, save 25%, and enjoy endless outfit<br>
+                        options, dressing your littles in no time!</p>
+
+
+                        <div class="sale__actions"> 
+                            <a href="/" class="sale__button-text">
+                                SHOP NOW
+                            </a>
+                            <a href="/" class="sale__button-arrow">
+                                <svg width="14" height="11" viewBox="0 0 14 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M9.8091 7.31276C8.90534 8.48215 8.40035 9.8373 8.20745 10.7469L9.3444 11C9.50608 10.2376 9.94517 9.05694 10.7212 8.05277C11.4906 7.0573 12.5597 6.27096 14 6.1736V4.98283C12.9893 4.98283 10.341 4.08993 9.3402 0L8.21165 0.28989C8.78002 2.61258 9.8412 4.08947 10.9536 4.98283H0V6.17489H10.915C10.492 6.51515 10.1244 6.90477 9.8091 7.31276Z" fill="white"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <img class="sale__image--clothes" src="./image/5frame/clothes.png" alt="Фотография одежды">
+                </div>
+
+                <div class="sale__column sale__column--right">
+                    <img class="sale__image--two-girls" src="./image/5frame/two_girls.png" alt="Две девочки">
+                    <p class="sale__content-post-title">The entire collection has a gender-neutral style<br>
+                    and every item matches perfectly with the next.</p>
+                </div>
+            </div>
+        </section>
+        <section class="buy">
+                <div class="buy__content">
+                    <h2 class="buy__title">Buy less, buy better</h2>
+                </div>
+        </section>
+
+        <section class="shop-the-look">
+            <div class="container">
+                <div class="shop-the-look__header">
+                    <h2 class="shop-the-look__subtitle">YOUR PERFECT MATCH</h2>
+                    <h1 class="shop-the-look__title">Shop the look</h1>
+                </div>
+
+                <div class="shop-the-look__slider">
+                <!-- Карточка 1 -->
+                <div class="slide">
+                    <img src="./image/7frame/1.png" alt="Cozy chic for the playground" class="slide__bg">
+                    <div class="slide__footer">
+                        <p>Cozy chic for the playground</p>
+                        <a href="#" class="view-products">VIEW PRODUCTS →</a>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="slide">
+                    <img src="./image/7frame/2.png" alt="Effortless Beach Style" class="slide__bg">
+                    <div class="slide__overlay">
+                    <div class="slide__products">
+                        <div class="product-item">
+                        <img src="./image/7frame/2__1.png" alt="Dress">
+                        <div class="product-info">
+                            <p>T-shirt Hamra Trees Navy</p>
+                            <p>2-3, 3-4, 4-5, 5-6, 6-7, 7-8, 8-9, 9-10 years</p>
+                            <button>Add</button>
+                        </div>
+                        </div>
+                        <div class="product-item">
+                        <img src="./image/7frame/2__2.png" alt="Pants">
+                        <div class="product-info">
+                            <p>T-shirt Hamra Trees Navy</p>
+                            <p>35.00 USD</p>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="slide__footer">
+                        <p>Effortless Beach Style</p>
+                        <a href="#" class="view-products">VIEW PRODUCTS →</a>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="slide">
+                    <img src="./image/7frame/3.png" alt="Forest School Essentials" class="slide__bg">
+                    <div class="slide__overlay">
+                    <div class="slide__products">
+                        <div class="product-item">
+                        <img src="./image/7frame/3__1.png" alt="Shirt">
+                        <div class="product-info">
+                            <p>T-shirt Hamra Trees Navy</p>
+                            <p>2-3, 3-4, 4-5, 5-6, 6-7, 7-8, 8-9, 9-10 years</p>
+                            <button>Notify me</button>
+                        </div>
+                        </div>
+                        <div class="product-item">
+                        <img src="./image/7frame/3__2.png" alt="Shorts">
+                        <div class="product-info">
+                            <p>T-shirt Hamra Trees Navy</p>
+                            <p>35.00 USD</p>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="slide__footer">
+                        <p>Forest School Essentials</p>
+                        <a href="#" class="view-products">VIEW PRODUCTS →</a>
+                    </div>
+                    </div>
+                </div>
+                </div>
+
+                <!-- Навигация -->
+                <div class="slider-navigation">
+                <button class="nav-btn prev">←</button>
+                <button class="nav-btn next">→</button>
+                </div>
+            </div>
+        </section>
+        <script src="./script.js"></script>
+    </main>
+</body>
+</html>
